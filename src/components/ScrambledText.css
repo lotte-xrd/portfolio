@@ -1,0 +1,15 @@
+.text-block {
+  margin: 0;
+  display: inline-block;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  color: #ffffff;
+}
+
+.text-block p {
+  margin: 0;
+}
+
+.char {
+  will-change: transform;
+  display: inline-block;
+}
